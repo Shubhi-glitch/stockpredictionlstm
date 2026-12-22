@@ -13,7 +13,11 @@ Apple, tested on 186 trading days from December 2016 to September 2017 that the 
 | Tomorrow's price equals today's | $1.035 |
 | LSTM on the last 20 daily returns | $1.033 |
 
-**No real difference.** A price chart from this LSTM looks impressive, because it follows the real line closely. So does the guess that needs no model at all. That is why the app always shows both.
+**No real difference.**
+
+![The LSTM line follows the real price, one day behind](docs/result.png)
+
+A price chart from this LSTM looks impressive, because it follows the real line closely. So does the guess that needs no model at all. That is why the app always shows both.
 
 ## How it is tested fairly
 
